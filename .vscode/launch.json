@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Run faq_bot.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/faq_bot.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Streamlit: Run app.py",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "app.py", "--server.headless=false"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
